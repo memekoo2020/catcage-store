@@ -26,8 +26,8 @@ const POLICY_CONTENT: Record<Exclude<PolicyKey, null>, { title: string; body: st
     body: 'We collect only the information needed to fulfill your order, send tracking updates, and provide customer support. We never sell your personal information to third parties.',
   },
   contact: {
-    title: 'Contact CATCAGE Support',
-    body: 'Questions about Dynamic vs. Static editions, wholesale bundles, or order tracking? Reach our support team Monday–Friday with typical replies within 24 business hours.',
+    title: 'Contact Hamase',
+    body: 'This is a demo showcase website built by Hamase. For custom store design, Shopify development, or collaboration inquiries, email memekoo2025@gmail.com.',
   },
 };
 
@@ -212,9 +212,23 @@ export const StoreDetails: React.FC<StoreDetailsProps> = ({ onSelectVariantAndBu
       <footer className="relative py-14 text-white/80">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 md:flex-row md:items-center md:px-10">
           <div>
-            <p className="text-xl font-light tracking-[-0.02em] text-white">CATCAGE</p>
-            <p className="mt-1 text-xs font-light text-white/70">
-              Automatic Interactive Red Laser Mouse Projector for Curious Cats · © 2026 CATCAGE
+            <div className="flex flex-wrap items-center gap-2.5">
+              <p className="text-xl font-light tracking-[-0.02em] text-white">CATCAGE</p>
+              <span className="rounded-full bg-white/[0.16] px-3 py-0.5 text-[11px] font-normal text-white/95">
+                Demo Showcase Website · 样板网站
+              </span>
+            </div>
+            <p className="mt-1.5 text-xs font-light text-white/75">
+              Designed &amp; Built by <strong className="font-medium text-white">Hamase</strong> ·{' '}
+              <a
+                href="mailto:memekoo2025@gmail.com"
+                className="underline decoration-white/40 underline-offset-4 transition hover:text-white hover:decoration-white"
+              >
+                memekoo2025@gmail.com
+              </a>
+            </p>
+            <p className="mt-1 text-[11px] font-light text-white/60">
+              For demonstration &amp; portfolio showcase purposes only · © 2026 Hamase
             </p>
           </div>
           <div className="flex flex-wrap gap-5 text-xs font-light">
